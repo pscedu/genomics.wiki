@@ -1,2 +1,2 @@
-## [[Quickstart: Doing Science on a Supercomputer|Home]]
+## [[Quickstart Tutorial: Doing Science on a Supercomputer|Home]]
 ## [[Moving Data]]
