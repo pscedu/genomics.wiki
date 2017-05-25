@@ -6,6 +6,6 @@ Supercomputing systems can enable scientific inquiry that would not otherwise be
 
 ## Overview
 Here are the topics we'll cover:
-[Getting Started](#headin)
+[Getting Started](#getting_started)
 
-## Getting Started <a name="headin"></a>
+## Getting Started <a name="getting_started"></a>
